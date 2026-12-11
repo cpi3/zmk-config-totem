@@ -1,4 +1,4 @@
-ZMK config for my TOTEM split keyboard (two halves + dongle with Prospector display).
+ZMK config for my TOTEM split keyboard (two halves + a plain XIAO BLE dongle over USB).
 
 ## Keymap
 
